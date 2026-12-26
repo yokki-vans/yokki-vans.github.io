@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catastrofa: Cat Mischief | ES.Dev</title>
+<meta name="description" content="Explore three homes as a mischievous cat. Play offline on Android. Screenshots, controls, help and privacy information from ES.Dev.">
+<meta property="og:title" content="Catastrofa: Cat Mischief">
+<meta property="og:image" content="https://yokki-vans.github.io/catastrofa/apartment.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yokki-vans.github.io/catastrofa/">
+<link rel="canonical" href="https://yokki-vans.github.io/catastrofa/">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="icon.png">
+<script defer src="scene.js"></script>
+</head>
+<body>
+<header>
+<a class="brand" href="./"><img src="icon.png" width="52" height="52" alt="">ES.Dev</a>
+<nav aria-label="Catastrofa"><a href="#play" data-key="guide">How to play</a>
+<a href="#help" data-key="support">Support</a><button type="button" id="language" lang="ru" hidden>Русский</button></nav>
+</header>
+<main>
+<section class="stage">
+<div class="pitch">
+<h1><img id="title" width="960" height="293" src="logo.png" alt="Catastrofa!"></h1>
+<p data-key="pitch">Your human just left. How much trouble can one little cat get into?</p>
+<a class="action" href="#rooms" data-key="action">Peek inside</a>
+<small>Android</small>
+</div>
+<picture class="kitten"><img width="780" height="780" fetchpriority="high" src="kitten.png" alt=""></picture>
+</section>
+<section id="rooms">
+<h2 data-key="rooms">One cat, three homes</h2>
+<p data-key="roomsCopy">Climb the shelves, tip a vase and dash through the archway. Explore eleven rooms across three homes, one visit at a time.</p>
+<div class="choice" hidden><button data-room="0" type="button" aria-pressed="true" data-key="name0">Apartment</button><button data-room="1" type="button" aria-pressed="false" data-key="name1">Lake house</button><button data-room="2" type="button" aria-pressed="false" data-key="name2">Loft</button></div>
+<div class="frames" aria-live="polite">
+<figure><img src="apartment.jpg" alt="The cat in the apartment" width="1280" height="720"></figure>
+<figure><img loading="lazy" src="lake.jpg" alt="The cat in the lake house" width="1280" height="720"></figure>
+<figure><img loading="lazy" src="loft.jpg" alt="The cat in the loft" width="1280" height="720"></figure>
+</div>
+</section>
+<section class="instructions" id="play">
+<h2 data-key="guide">How to play</h2>
+<dl>
+<dt data-key="move">Find your feet</dt><dd data-key="howMove">Drag the left stick to move. Swipe on the right to look around. Tap the arrow to jump onto furniture.</dd>
+<dt data-key="strike">Put a paw to work</dt><dd data-key="howStrike">Tap the paw to swat an object. Hold it near a curtain or wallpaper to scratch. Go for a few hits in a row to start a combo.</dd>
+<dt data-key="earn">Dress up</dt><dd data-key="howEarn">Finish rounds to earn paws and unlock new coats. The damage total is a game score in your local currency. You never owe any money.</dd>
+</dl>
+</section>
+<section id="help">
+<h2 data-key="support">Support</h2>
+<p data-key="note">Need a hand? Tell us which room you were playing in and what happened. Include your Android version and device model. Please leave out any personal details about children.</p>
+<a href="mailto:evhenii.svistunov@gmail.com">evhenii.svistunov@gmail.com</a>
+</section>
+</main>
+<footer><span>ES.Dev</span><a class="policy-link" data-key="privacy" href="privacy/">Privacy policy</a></footer>
+</body>
+</html>
